@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Armstrong-Number-Checker/static/css/main.89ed8abc.css",
+    "main.js": "/Armstrong-Number-Checker/static/js/main.a33cff50.js",
+    "static/js/453.0277e4ae.chunk.js": "/Armstrong-Number-Checker/static/js/453.0277e4ae.chunk.js",
+    "index.html": "/Armstrong-Number-Checker/index.html",
+    "main.89ed8abc.css.map": "/Armstrong-Number-Checker/static/css/main.89ed8abc.css.map",
+    "main.a33cff50.js.map": "/Armstrong-Number-Checker/static/js/main.a33cff50.js.map",
+    "453.0277e4ae.chunk.js.map": "/Armstrong-Number-Checker/static/js/453.0277e4ae.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.89ed8abc.css",
+    "static/js/main.a33cff50.js"
+  ]
+}
